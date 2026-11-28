@@ -1,0 +1,4 @@
+upstream: https://github.com/rails/kredis
+commit: 5ba524608cfc733b32f63ae05ade01aac168bfdf
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
